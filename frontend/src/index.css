@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-screen bg-background text-slate-100 antialiased;
+}
+
+.glass-panel {
+  @apply bg-slate-900/40 border border-slate-700/60 backdrop-blur-md shadow-glass rounded-2xl;
+}
+
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+.card-3d:hover {
+  transform: translateY(-6px) rotateX(6deg) rotateY(-6deg);
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.9);
+}
+
+.parallax-layer {
+  transform-style: preserve-3d;
+}
+
+.scroll-snap-y {
+  scroll-snap-type: y mandatory;
+}
+
+.scroll-snap-child {
+  scroll-snap-align: start;
+}
